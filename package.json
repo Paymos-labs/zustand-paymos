@@ -1,6 +1,6 @@
 {
   "name": "zustand-paymos",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Zero-runtime-dependency TypeScript Zustand v4/v5 invoice store slice, secret-redacting middleware, safe persist storage, and Node.js BFF HMAC-SHA256 & webhook server suite for Paymos custodial crypto payment processing.",
   "type": "module",
   "license": "MIT",
